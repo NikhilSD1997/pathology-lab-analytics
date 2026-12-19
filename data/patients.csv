@@ -1,0 +1,2201 @@
+patient_id,gender,age,area
+P00001,F,23,Garkheda
+P00002,F,40,Beed Bypass
+P00003,M,54,Harsul
+P00004,F,1,Beed Bypass
+P00005,F,61,Waluj
+P00006,F,21,Beed Bypass
+P00007,M,48,Osmanpura
+P00008,M,46,CIDCO
+P00009,M,62,Osmanpura
+P00010,F,52,Beed Bypass
+P00011,M,1,Padegaon
+P00012,M,28,Paithan Gate
+P00013,M,44,Paithan Gate
+P00014,F,38,Jalna Road
+P00015,M,51,CIDCO
+P00016,F,56,Jalna Road
+P00017,F,53,Harsul
+P00018,F,38,Harsul
+P00019,M,9,CIDCO
+P00020,F,34,Garkheda
+P00021,F,49,Waluj
+P00022,F,22,Padegaon
+P00023,M,53,Paithan Gate
+P00024,M,58,Beed Bypass
+P00025,M,44,Jalna Road
+P00026,F,1,CIDCO
+P00027,M,19,Padegaon
+P00028,M,76,Waluj
+P00029,M,32,Paithan Gate
+P00030,F,6,Waluj
+P00031,M,64,Waluj
+P00032,F,42,Osmanpura
+P00033,F,62,CIDCO
+P00034,M,47,Harsul
+P00035,F,50,Harsul
+P00036,M,49,Garkheda
+P00037,F,55,Beed Bypass
+P00038,F,83,Osmanpura
+P00039,F,59,Cantonment
+P00040,M,14,Harsul
+P00041,F,50,Harsul
+P00042,F,63,Garkheda
+P00043,F,64,Osmanpura
+P00044,F,34,Harsul
+P00045,F,63,Paithan Gate
+P00046,M,59,CIDCO
+P00047,M,88,Harsul
+P00048,F,28,Cantonment
+P00049,M,33,Waluj
+P00050,M,36,CIDCO
+P00051,F,33,Padegaon
+P00052,F,26,Padegaon
+P00053,M,1,Padegaon
+P00054,F,34,Beed Bypass
+P00055,M,49,Paithan Gate
+P00056,F,33,Harsul
+P00057,M,77,Beed Bypass
+P00058,F,42,Paithan Gate
+P00059,F,65,Padegaon
+P00060,F,47,Padegaon
+P00061,M,57,Waluj
+P00062,F,47,Beed Bypass
+P00063,M,67,CIDCO
+P00064,M,43,Waluj
+P00065,F,51,Cantonment
+P00066,M,49,Paithan Gate
+P00067,F,37,CIDCO
+P00068,F,49,Padegaon
+P00069,M,82,Garkheda
+P00070,F,37,Harsul
+P00071,M,50,Harsul
+P00072,F,65,Jalna Road
+P00073,M,63,Harsul
+P00074,F,42,Cantonment
+P00075,M,1,Paithan Gate
+P00076,M,51,Beed Bypass
+P00077,M,2,CIDCO
+P00078,F,68,Jalna Road
+P00079,F,45,Cantonment
+P00080,F,60,Jalna Road
+P00081,F,26,Garkheda
+P00082,F,14,Paithan Gate
+P00083,F,47,Harsul
+P00084,M,41,Cantonment
+P00085,F,33,Jalna Road
+P00086,F,44,Garkheda
+P00087,M,92,Paithan Gate
+P00088,M,57,Osmanpura
+P00089,F,61,CIDCO
+P00090,M,57,Osmanpura
+P00091,F,69,Cantonment
+P00092,M,39,Padegaon
+P00093,M,5,Osmanpura
+P00094,F,39,Paithan Gate
+P00095,M,57,Padegaon
+P00096,M,25,Paithan Gate
+P00097,F,39,Osmanpura
+P00098,F,30,Padegaon
+P00099,M,69,Osmanpura
+P00100,M,55,Padegaon
+P00101,F,54,Beed Bypass
+P00102,F,53,Osmanpura
+P00103,F,41,Paithan Gate
+P00104,M,46,Harsul
+P00105,M,21,Harsul
+P00106,M,3,Jalna Road
+P00107,M,45,Beed Bypass
+P00108,F,48,Garkheda
+P00109,M,64,Garkheda
+P00110,F,70,Paithan Gate
+P00111,F,70,Garkheda
+P00112,F,24,Harsul
+P00113,M,36,Cantonment
+P00114,F,51,Osmanpura
+P00115,F,88,CIDCO
+P00116,F,69,Padegaon
+P00117,M,62,Beed Bypass
+P00118,M,35,Cantonment
+P00119,F,26,Harsul
+P00120,M,56,Osmanpura
+P00121,M,22,Waluj
+P00122,F,38,Jalna Road
+P00123,F,40,Waluj
+P00124,F,71,Garkheda
+P00125,M,36,Cantonment
+P00126,F,1,Waluj
+P00127,M,51,Waluj
+P00128,F,29,Cantonment
+P00129,F,43,Padegaon
+P00130,M,40,Waluj
+P00131,M,37,Jalna Road
+P00132,M,56,Jalna Road
+P00133,F,14,Padegaon
+P00134,F,33,Paithan Gate
+P00135,F,54,Beed Bypass
+P00136,F,31,Padegaon
+P00137,M,13,Paithan Gate
+P00138,F,54,Harsul
+P00139,M,62,Waluj
+P00140,M,41,Garkheda
+P00141,F,7,Padegaon
+P00142,F,55,Padegaon
+P00143,M,12,Jalna Road
+P00144,F,48,Harsul
+P00145,F,26,Harsul
+P00146,F,21,Osmanpura
+P00147,F,34,Cantonment
+P00148,M,39,Garkheda
+P00149,M,30,Garkheda
+P00150,M,53,Jalna Road
+P00151,F,34,Osmanpura
+P00152,F,60,Jalna Road
+P00153,M,47,Garkheda
+P00154,M,29,Cantonment
+P00155,M,26,Padegaon
+P00156,F,12,Osmanpura
+P00157,F,47,Waluj
+P00158,M,36,Jalna Road
+P00159,M,1,Beed Bypass
+P00160,F,32,Padegaon
+P00161,M,26,Paithan Gate
+P00162,F,70,CIDCO
+P00163,M,11,Harsul
+P00164,M,16,Osmanpura
+P00165,F,62,CIDCO
+P00166,M,66,Padegaon
+P00167,M,29,Garkheda
+P00168,M,31,Garkheda
+P00169,M,53,Paithan Gate
+P00170,M,1,Jalna Road
+P00171,M,8,Waluj
+P00172,M,37,Jalna Road
+P00173,M,70,Garkheda
+P00174,F,34,CIDCO
+P00175,F,44,CIDCO
+P00176,M,62,Cantonment
+P00177,M,80,Cantonment
+P00178,F,32,CIDCO
+P00179,F,42,Osmanpura
+P00180,F,75,Jalna Road
+P00181,M,15,Waluj
+P00182,M,60,Paithan Gate
+P00183,M,24,Padegaon
+P00184,M,44,Paithan Gate
+P00185,F,38,Garkheda
+P00186,M,25,Jalna Road
+P00187,M,24,Beed Bypass
+P00188,M,47,Osmanpura
+P00189,F,60,Harsul
+P00190,M,40,Cantonment
+P00191,F,43,Jalna Road
+P00192,M,52,Harsul
+P00193,F,25,Waluj
+P00194,M,55,Harsul
+P00195,F,57,Cantonment
+P00196,F,89,Garkheda
+P00197,F,35,Padegaon
+P00198,F,34,Garkheda
+P00199,F,56,Padegaon
+P00200,F,57,Cantonment
+P00201,F,32,Beed Bypass
+P00202,M,35,Harsul
+P00203,F,52,Cantonment
+P00204,F,27,Harsul
+P00205,F,35,Garkheda
+P00206,M,44,Garkheda
+P00207,M,60,Paithan Gate
+P00208,F,31,Waluj
+P00209,M,9,Cantonment
+P00210,M,8,Garkheda
+P00211,F,19,Jalna Road
+P00212,M,18,Padegaon
+P00213,M,39,Harsul
+P00214,M,21,Paithan Gate
+P00215,M,29,Cantonment
+P00216,M,28,Cantonment
+P00217,M,34,Garkheda
+P00218,F,66,CIDCO
+P00219,M,54,Cantonment
+P00220,F,42,Waluj
+P00221,F,34,Garkheda
+P00222,F,34,Cantonment
+P00223,M,48,Padegaon
+P00224,F,53,Harsul
+P00225,F,26,Paithan Gate
+P00226,F,43,Osmanpura
+P00227,F,5,Osmanpura
+P00228,F,46,Harsul
+P00229,F,56,Padegaon
+P00230,M,37,Jalna Road
+P00231,F,75,Padegaon
+P00232,M,26,Garkheda
+P00233,F,46,Cantonment
+P00234,F,41,Osmanpura
+P00235,M,40,Paithan Gate
+P00236,F,40,CIDCO
+P00237,M,44,Harsul
+P00238,F,57,Jalna Road
+P00239,M,67,CIDCO
+P00240,F,42,Padegaon
+P00241,M,57,Padegaon
+P00242,F,29,Garkheda
+P00243,F,56,CIDCO
+P00244,F,28,Garkheda
+P00245,F,62,Cantonment
+P00246,F,82,Garkheda
+P00247,F,40,Beed Bypass
+P00248,M,3,CIDCO
+P00249,F,32,Beed Bypass
+P00250,M,64,Harsul
+P00251,F,52,Beed Bypass
+P00252,M,46,Paithan Gate
+P00253,F,60,Paithan Gate
+P00254,F,51,CIDCO
+P00255,M,64,Osmanpura
+P00256,F,59,Beed Bypass
+P00257,F,69,Osmanpura
+P00258,F,48,Beed Bypass
+P00259,F,58,Beed Bypass
+P00260,F,36,Paithan Gate
+P00261,F,31,Osmanpura
+P00262,M,73,Osmanpura
+P00263,M,46,CIDCO
+P00264,M,56,Jalna Road
+P00265,F,44,Jalna Road
+P00266,M,31,Cantonment
+P00267,F,42,Cantonment
+P00268,F,68,Harsul
+P00269,M,52,Beed Bypass
+P00270,F,11,Beed Bypass
+P00271,F,38,CIDCO
+P00272,M,74,Cantonment
+P00273,M,38,Beed Bypass
+P00274,M,10,Jalna Road
+P00275,M,76,Cantonment
+P00276,M,54,Beed Bypass
+P00277,F,41,Beed Bypass
+P00278,M,35,Harsul
+P00279,M,61,Cantonment
+P00280,F,32,Osmanpura
+P00281,F,63,Osmanpura
+P00282,F,52,Padegaon
+P00283,F,46,Cantonment
+P00284,F,45,Cantonment
+P00285,M,39,Garkheda
+P00286,F,61,Cantonment
+P00287,F,26,Jalna Road
+P00288,F,13,Waluj
+P00289,M,53,Harsul
+P00290,F,53,Beed Bypass
+P00291,F,51,Cantonment
+P00292,M,49,Paithan Gate
+P00293,F,36,Paithan Gate
+P00294,F,56,Cantonment
+P00295,M,41,Beed Bypass
+P00296,M,33,Osmanpura
+P00297,F,36,Harsul
+P00298,M,78,Osmanpura
+P00299,M,11,Jalna Road
+P00300,M,51,Garkheda
+P00301,M,12,Harsul
+P00302,F,40,Jalna Road
+P00303,F,34,Harsul
+P00304,M,4,CIDCO
+P00305,F,49,Waluj
+P00306,F,35,Cantonment
+P00307,M,4,Cantonment
+P00308,F,57,Garkheda
+P00309,M,68,CIDCO
+P00310,F,69,Osmanpura
+P00311,F,48,Cantonment
+P00312,F,43,Beed Bypass
+P00313,M,66,Cantonment
+P00314,F,72,Jalna Road
+P00315,M,62,Jalna Road
+P00316,M,25,Padegaon
+P00317,M,46,Cantonment
+P00318,F,50,Paithan Gate
+P00319,M,9,Cantonment
+P00320,F,50,Waluj
+P00321,F,83,CIDCO
+P00322,M,54,Garkheda
+P00323,M,69,Harsul
+P00324,M,45,Osmanpura
+P00325,F,41,Cantonment
+P00326,F,49,Waluj
+P00327,M,27,CIDCO
+P00328,F,25,Waluj
+P00329,M,65,Osmanpura
+P00330,F,67,Garkheda
+P00331,F,24,Cantonment
+P00332,F,59,Cantonment
+P00333,F,40,Garkheda
+P00334,F,48,Waluj
+P00335,M,50,Beed Bypass
+P00336,M,60,Jalna Road
+P00337,M,43,Paithan Gate
+P00338,F,67,Padegaon
+P00339,F,48,Beed Bypass
+P00340,F,53,CIDCO
+P00341,F,27,Beed Bypass
+P00342,M,81,Osmanpura
+P00343,F,50,Beed Bypass
+P00344,M,55,Harsul
+P00345,M,13,Jalna Road
+P00346,F,27,Jalna Road
+P00347,F,64,CIDCO
+P00348,F,47,Padegaon
+P00349,M,8,Beed Bypass
+P00350,F,61,Cantonment
+P00351,M,32,Garkheda
+P00352,F,67,Osmanpura
+P00353,F,40,Cantonment
+P00354,M,46,Paithan Gate
+P00355,M,63,Garkheda
+P00356,M,26,Osmanpura
+P00357,F,24,Padegaon
+P00358,M,38,Jalna Road
+P00359,F,57,Harsul
+P00360,F,18,Paithan Gate
+P00361,F,12,Osmanpura
+P00362,M,57,Beed Bypass
+P00363,F,31,Beed Bypass
+P00364,M,35,Padegaon
+P00365,F,9,Garkheda
+P00366,F,30,CIDCO
+P00367,F,42,Osmanpura
+P00368,F,59,Garkheda
+P00369,M,28,Jalna Road
+P00370,F,72,Padegaon
+P00371,M,30,Waluj
+P00372,F,30,Jalna Road
+P00373,M,70,CIDCO
+P00374,M,46,Jalna Road
+P00375,M,32,Cantonment
+P00376,M,39,Beed Bypass
+P00377,M,66,Osmanpura
+P00378,F,68,Jalna Road
+P00379,F,27,Waluj
+P00380,M,41,CIDCO
+P00381,M,44,Jalna Road
+P00382,M,24,CIDCO
+P00383,F,41,Waluj
+P00384,M,42,Cantonment
+P00385,M,63,Waluj
+P00386,M,64,Padegaon
+P00387,F,36,Osmanpura
+P00388,M,38,Harsul
+P00389,F,54,Paithan Gate
+P00390,F,31,Garkheda
+P00391,F,53,Paithan Gate
+P00392,F,40,Garkheda
+P00393,F,25,Jalna Road
+P00394,M,25,Waluj
+P00395,F,68,CIDCO
+P00396,F,39,Osmanpura
+P00397,M,72,Garkheda
+P00398,F,33,Cantonment
+P00399,M,47,Harsul
+P00400,F,85,Paithan Gate
+P00401,F,23,Jalna Road
+P00402,F,8,Waluj
+P00403,F,65,Cantonment
+P00404,F,27,Cantonment
+P00405,F,42,Padegaon
+P00406,F,31,Paithan Gate
+P00407,M,47,Cantonment
+P00408,F,25,CIDCO
+P00409,F,39,Paithan Gate
+P00410,M,50,Paithan Gate
+P00411,M,24,Osmanpura
+P00412,F,29,Waluj
+P00413,M,36,Harsul
+P00414,M,16,Waluj
+P00415,M,34,Cantonment
+P00416,M,44,Paithan Gate
+P00417,M,35,Harsul
+P00418,F,37,Waluj
+P00419,M,42,Garkheda
+P00420,F,30,Cantonment
+P00421,F,54,Padegaon
+P00422,M,68,Jalna Road
+P00423,M,34,Waluj
+P00424,F,51,Padegaon
+P00425,M,38,CIDCO
+P00426,M,49,Waluj
+P00427,F,70,Beed Bypass
+P00428,F,51,Jalna Road
+P00429,F,10,Waluj
+P00430,M,50,Beed Bypass
+P00431,F,64,CIDCO
+P00432,F,38,Padegaon
+P00433,M,60,Jalna Road
+P00434,F,30,Osmanpura
+P00435,M,15,Padegaon
+P00436,M,45,CIDCO
+P00437,F,10,CIDCO
+P00438,M,38,Cantonment
+P00439,M,65,Paithan Gate
+P00440,F,8,CIDCO
+P00441,F,19,Beed Bypass
+P00442,F,23,CIDCO
+P00443,F,41,Cantonment
+P00444,F,35,Cantonment
+P00445,M,67,Cantonment
+P00446,M,59,CIDCO
+P00447,M,51,Beed Bypass
+P00448,M,45,Jalna Road
+P00449,F,49,Beed Bypass
+P00450,M,26,Padegaon
+P00451,M,57,Waluj
+P00452,M,22,Osmanpura
+P00453,M,57,Padegaon
+P00454,F,63,Paithan Gate
+P00455,M,46,Paithan Gate
+P00456,M,39,Paithan Gate
+P00457,M,49,Jalna Road
+P00458,F,1,Waluj
+P00459,F,47,Osmanpura
+P00460,F,40,Paithan Gate
+P00461,M,41,Paithan Gate
+P00462,M,55,Harsul
+P00463,F,41,Garkheda
+P00464,F,21,Osmanpura
+P00465,F,39,Beed Bypass
+P00466,F,43,Beed Bypass
+P00467,F,44,Osmanpura
+P00468,M,45,Garkheda
+P00469,M,61,Garkheda
+P00470,F,22,Padegaon
+P00471,M,45,Cantonment
+P00472,F,65,Cantonment
+P00473,F,11,Harsul
+P00474,F,45,CIDCO
+P00475,F,31,Beed Bypass
+P00476,F,35,Jalna Road
+P00477,F,26,Paithan Gate
+P00478,F,39,Paithan Gate
+P00479,F,75,Waluj
+P00480,M,19,Osmanpura
+P00481,F,21,Jalna Road
+P00482,F,19,Garkheda
+P00483,M,73,Paithan Gate
+P00484,M,34,Garkheda
+P00485,F,42,Cantonment
+P00486,F,35,Cantonment
+P00487,M,25,Padegaon
+P00488,M,38,Harsul
+P00489,M,86,Waluj
+P00490,M,67,Beed Bypass
+P00491,F,27,Waluj
+P00492,M,54,Cantonment
+P00493,M,27,Garkheda
+P00494,F,10,Jalna Road
+P00495,M,60,Cantonment
+P00496,M,63,CIDCO
+P00497,F,61,Osmanpura
+P00498,F,34,Cantonment
+P00499,F,39,Cantonment
+P00500,F,55,Harsul
+P00501,F,49,Paithan Gate
+P00502,F,35,Beed Bypass
+P00503,F,13,CIDCO
+P00504,F,44,Cantonment
+P00505,F,61,Beed Bypass
+P00506,F,20,Waluj
+P00507,F,53,Cantonment
+P00508,M,48,Cantonment
+P00509,F,56,Cantonment
+P00510,M,58,Waluj
+P00511,F,29,Garkheda
+P00512,F,13,Waluj
+P00513,F,32,Jalna Road
+P00514,F,58,Padegaon
+P00515,M,32,Harsul
+P00516,F,30,Waluj
+P00517,F,9,Osmanpura
+P00518,M,74,Paithan Gate
+P00519,M,57,Padegaon
+P00520,M,56,Cantonment
+P00521,F,59,CIDCO
+P00522,F,52,CIDCO
+P00523,F,38,Jalna Road
+P00524,M,39,Jalna Road
+P00525,F,34,Beed Bypass
+P00526,M,89,Waluj
+P00527,F,52,Paithan Gate
+P00528,M,34,Waluj
+P00529,F,50,Paithan Gate
+P00530,F,24,Waluj
+P00531,F,69,Osmanpura
+P00532,F,30,Beed Bypass
+P00533,M,51,Cantonment
+P00534,M,61,Jalna Road
+P00535,M,49,Cantonment
+P00536,M,44,Padegaon
+P00537,F,42,Osmanpura
+P00538,F,41,Beed Bypass
+P00539,F,32,Paithan Gate
+P00540,F,34,Cantonment
+P00541,F,69,Jalna Road
+P00542,F,40,Cantonment
+P00543,M,28,Harsul
+P00544,M,33,Garkheda
+P00545,F,62,Paithan Gate
+P00546,F,54,Cantonment
+P00547,M,52,Harsul
+P00548,F,37,Beed Bypass
+P00549,F,52,Beed Bypass
+P00550,M,30,Paithan Gate
+P00551,M,37,Garkheda
+P00552,F,59,Waluj
+P00553,F,58,CIDCO
+P00554,M,24,Jalna Road
+P00555,F,27,CIDCO
+P00556,M,44,Padegaon
+P00557,F,73,Padegaon
+P00558,M,8,Beed Bypass
+P00559,F,47,Garkheda
+P00560,M,17,Osmanpura
+P00561,M,31,Padegaon
+P00562,F,35,Harsul
+P00563,M,34,Harsul
+P00564,M,32,CIDCO
+P00565,M,42,Cantonment
+P00566,F,32,CIDCO
+P00567,F,16,Harsul
+P00568,F,56,Garkheda
+P00569,M,56,Harsul
+P00570,M,57,Garkheda
+P00571,M,14,CIDCO
+P00572,F,47,Harsul
+P00573,F,54,Cantonment
+P00574,F,23,Cantonment
+P00575,F,42,Padegaon
+P00576,M,40,Jalna Road
+P00577,F,75,Padegaon
+P00578,F,77,Cantonment
+P00579,M,12,Jalna Road
+P00580,M,87,Osmanpura
+P00581,M,26,CIDCO
+P00582,M,60,Osmanpura
+P00583,M,59,Waluj
+P00584,M,24,Garkheda
+P00585,F,51,Garkheda
+P00586,M,40,Padegaon
+P00587,M,52,Cantonment
+P00588,F,46,Garkheda
+P00589,F,64,Beed Bypass
+P00590,F,43,Beed Bypass
+P00591,M,39,CIDCO
+P00592,F,62,Jalna Road
+P00593,M,52,Osmanpura
+P00594,M,55,Beed Bypass
+P00595,F,30,CIDCO
+P00596,F,23,Harsul
+P00597,F,32,Osmanpura
+P00598,F,31,Garkheda
+P00599,F,56,Harsul
+P00600,M,60,CIDCO
+P00601,M,39,Garkheda
+P00602,M,68,Paithan Gate
+P00603,M,67,Waluj
+P00604,F,46,Cantonment
+P00605,M,27,Padegaon
+P00606,F,70,Padegaon
+P00607,F,41,Padegaon
+P00608,F,44,CIDCO
+P00609,M,36,Waluj
+P00610,F,26,Jalna Road
+P00611,F,16,Harsul
+P00612,F,53,Waluj
+P00613,F,28,Garkheda
+P00614,F,92,Harsul
+P00615,F,22,Jalna Road
+P00616,M,19,Jalna Road
+P00617,F,51,Paithan Gate
+P00618,M,70,Beed Bypass
+P00619,F,43,Harsul
+P00620,F,52,Padegaon
+P00621,F,9,Paithan Gate
+P00622,M,30,Garkheda
+P00623,M,23,Waluj
+P00624,F,8,Jalna Road
+P00625,M,44,Osmanpura
+P00626,M,2,Jalna Road
+P00627,M,18,Jalna Road
+P00628,M,32,Cantonment
+P00629,M,27,Paithan Gate
+P00630,F,49,Padegaon
+P00631,M,48,Osmanpura
+P00632,M,58,Cantonment
+P00633,M,56,Waluj
+P00634,M,63,Jalna Road
+P00635,M,42,Waluj
+P00636,F,47,Padegaon
+P00637,M,51,Jalna Road
+P00638,M,45,Waluj
+P00639,M,35,Beed Bypass
+P00640,M,36,Waluj
+P00641,M,27,Jalna Road
+P00642,M,50,Waluj
+P00643,F,40,Beed Bypass
+P00644,M,30,Jalna Road
+P00645,F,30,Waluj
+P00646,F,20,Padegaon
+P00647,M,60,Osmanpura
+P00648,M,43,Osmanpura
+P00649,F,26,Harsul
+P00650,F,57,Osmanpura
+P00651,M,32,Waluj
+P00652,M,17,Garkheda
+P00653,M,60,Paithan Gate
+P00654,F,32,Waluj
+P00655,F,35,Beed Bypass
+P00656,M,43,Padegaon
+P00657,M,63,Osmanpura
+P00658,F,42,Osmanpura
+P00659,M,20,Beed Bypass
+P00660,M,52,Harsul
+P00661,F,33,Garkheda
+P00662,M,76,Harsul
+P00663,M,42,Harsul
+P00664,M,2,Garkheda
+P00665,F,48,Garkheda
+P00666,M,77,Padegaon
+P00667,M,70,Harsul
+P00668,M,75,Osmanpura
+P00669,M,24,Padegaon
+P00670,F,58,Paithan Gate
+P00671,M,29,Osmanpura
+P00672,F,46,Jalna Road
+P00673,F,19,Paithan Gate
+P00674,F,30,Jalna Road
+P00675,M,30,Cantonment
+P00676,F,58,Cantonment
+P00677,F,56,Waluj
+P00678,M,47,Jalna Road
+P00679,F,18,Padegaon
+P00680,F,36,Padegaon
+P00681,M,29,Jalna Road
+P00682,F,58,Cantonment
+P00683,M,63,CIDCO
+P00684,F,61,Jalna Road
+P00685,F,28,Paithan Gate
+P00686,M,1,Waluj
+P00687,F,10,Padegaon
+P00688,M,68,Harsul
+P00689,F,35,Beed Bypass
+P00690,F,28,Beed Bypass
+P00691,M,72,Beed Bypass
+P00692,M,65,Cantonment
+P00693,M,42,Padegaon
+P00694,M,37,Jalna Road
+P00695,M,40,Harsul
+P00696,M,46,Garkheda
+P00697,M,71,Harsul
+P00698,M,50,Harsul
+P00699,F,55,Garkheda
+P00700,F,63,Beed Bypass
+P00701,F,21,Paithan Gate
+P00702,M,56,Waluj
+P00703,F,37,Osmanpura
+P00704,F,1,Harsul
+P00705,M,4,Waluj
+P00706,M,24,Garkheda
+P00707,F,52,Jalna Road
+P00708,M,44,Padegaon
+P00709,F,45,Cantonment
+P00710,F,77,Jalna Road
+P00711,M,19,Beed Bypass
+P00712,M,42,Garkheda
+P00713,F,47,Jalna Road
+P00714,F,29,Cantonment
+P00715,M,43,CIDCO
+P00716,F,13,Osmanpura
+P00717,F,67,Paithan Gate
+P00718,F,30,Paithan Gate
+P00719,F,79,Harsul
+P00720,M,41,Osmanpura
+P00721,M,61,CIDCO
+P00722,F,41,Harsul
+P00723,M,41,Osmanpura
+P00724,F,31,Beed Bypass
+P00725,F,44,Garkheda
+P00726,M,48,Padegaon
+P00727,F,28,Waluj
+P00728,M,40,Paithan Gate
+P00729,F,31,Garkheda
+P00730,M,83,Cantonment
+P00731,F,40,Paithan Gate
+P00732,F,70,Osmanpura
+P00733,M,38,Padegaon
+P00734,F,47,Garkheda
+P00735,F,18,Beed Bypass
+P00736,F,34,Jalna Road
+P00737,F,46,Waluj
+P00738,F,71,Harsul
+P00739,M,46,Padegaon
+P00740,F,67,Cantonment
+P00741,M,54,Garkheda
+P00742,F,71,Osmanpura
+P00743,F,41,Harsul
+P00744,M,85,Jalna Road
+P00745,M,33,Padegaon
+P00746,F,28,Cantonment
+P00747,M,20,Osmanpura
+P00748,F,84,Beed Bypass
+P00749,M,57,Osmanpura
+P00750,F,36,Jalna Road
+P00751,M,64,Waluj
+P00752,M,54,Beed Bypass
+P00753,F,77,Harsul
+P00754,F,14,Padegaon
+P00755,M,37,Padegaon
+P00756,M,34,Beed Bypass
+P00757,F,6,Jalna Road
+P00758,F,61,Jalna Road
+P00759,M,37,Cantonment
+P00760,F,55,Padegaon
+P00761,F,84,Padegaon
+P00762,F,36,Garkheda
+P00763,F,34,Beed Bypass
+P00764,F,44,Osmanpura
+P00765,M,60,Harsul
+P00766,F,32,Beed Bypass
+P00767,F,31,Paithan Gate
+P00768,F,61,Padegaon
+P00769,M,49,Waluj
+P00770,M,5,Garkheda
+P00771,F,20,Osmanpura
+P00772,M,69,Harsul
+P00773,F,49,Osmanpura
+P00774,M,28,CIDCO
+P00775,F,39,Jalna Road
+P00776,F,42,Waluj
+P00777,M,55,Padegaon
+P00778,M,18,Paithan Gate
+P00779,F,27,Paithan Gate
+P00780,F,47,Waluj
+P00781,M,40,Waluj
+P00782,F,52,Harsul
+P00783,F,20,CIDCO
+P00784,M,48,Waluj
+P00785,M,62,Cantonment
+P00786,M,51,Beed Bypass
+P00787,M,45,Harsul
+P00788,M,40,Padegaon
+P00789,M,27,Padegaon
+P00790,F,41,Padegaon
+P00791,M,65,Waluj
+P00792,F,40,Jalna Road
+P00793,M,26,Jalna Road
+P00794,M,33,Beed Bypass
+P00795,F,46,Padegaon
+P00796,F,35,Jalna Road
+P00797,M,51,Harsul
+P00798,M,51,Paithan Gate
+P00799,M,58,Padegaon
+P00800,F,68,Jalna Road
+P00801,M,60,Paithan Gate
+P00802,M,25,Jalna Road
+P00803,M,26,Cantonment
+P00804,F,41,Harsul
+P00805,F,34,Waluj
+P00806,F,22,Jalna Road
+P00807,F,34,CIDCO
+P00808,M,33,Osmanpura
+P00809,M,30,Padegaon
+P00810,M,36,Beed Bypass
+P00811,F,63,Jalna Road
+P00812,F,46,Garkheda
+P00813,F,86,Beed Bypass
+P00814,F,45,Garkheda
+P00815,F,37,CIDCO
+P00816,F,42,Cantonment
+P00817,M,47,Waluj
+P00818,M,50,Jalna Road
+P00819,M,79,Jalna Road
+P00820,F,27,Jalna Road
+P00821,M,57,Osmanpura
+P00822,F,46,CIDCO
+P00823,F,14,CIDCO
+P00824,F,56,Osmanpura
+P00825,M,65,CIDCO
+P00826,M,27,Osmanpura
+P00827,M,42,Waluj
+P00828,F,11,CIDCO
+P00829,F,19,Padegaon
+P00830,F,61,Padegaon
+P00831,M,34,Waluj
+P00832,M,22,Padegaon
+P00833,M,46,Harsul
+P00834,F,33,CIDCO
+P00835,F,34,Garkheda
+P00836,M,55,Osmanpura
+P00837,F,21,Padegaon
+P00838,M,26,Harsul
+P00839,F,45,Paithan Gate
+P00840,M,59,Waluj
+P00841,M,64,Cantonment
+P00842,F,30,Cantonment
+P00843,M,59,CIDCO
+P00844,M,28,Cantonment
+P00845,M,75,Waluj
+P00846,M,22,Jalna Road
+P00847,F,66,Beed Bypass
+P00848,F,30,Harsul
+P00849,F,78,Osmanpura
+P00850,M,53,Paithan Gate
+P00851,F,24,Garkheda
+P00852,M,33,Paithan Gate
+P00853,M,56,Beed Bypass
+P00854,M,61,Jalna Road
+P00855,F,41,Padegaon
+P00856,F,43,Osmanpura
+P00857,F,56,Beed Bypass
+P00858,F,44,Garkheda
+P00859,F,19,Jalna Road
+P00860,F,27,Osmanpura
+P00861,F,46,Garkheda
+P00862,M,64,Osmanpura
+P00863,M,71,Padegaon
+P00864,M,56,Padegaon
+P00865,F,47,Waluj
+P00866,F,55,Garkheda
+P00867,F,30,Jalna Road
+P00868,M,39,Paithan Gate
+P00869,F,27,Jalna Road
+P00870,M,20,Garkheda
+P00871,M,48,Cantonment
+P00872,M,45,CIDCO
+P00873,M,54,Osmanpura
+P00874,F,52,Harsul
+P00875,M,46,Jalna Road
+P00876,F,52,Beed Bypass
+P00877,M,41,Cantonment
+P00878,M,49,Osmanpura
+P00879,F,29,Padegaon
+P00880,M,49,Waluj
+P00881,F,54,Osmanpura
+P00882,F,30,Jalna Road
+P00883,F,43,Paithan Gate
+P00884,M,31,Garkheda
+P00885,M,33,Paithan Gate
+P00886,F,22,Cantonment
+P00887,M,65,Paithan Gate
+P00888,M,61,Osmanpura
+P00889,M,52,Waluj
+P00890,F,77,Padegaon
+P00891,F,39,Osmanpura
+P00892,F,92,Jalna Road
+P00893,F,38,Waluj
+P00894,M,47,Padegaon
+P00895,F,35,Jalna Road
+P00896,M,49,Beed Bypass
+P00897,F,57,Padegaon
+P00898,M,40,Garkheda
+P00899,F,74,Paithan Gate
+P00900,M,46,CIDCO
+P00901,M,47,Padegaon
+P00902,M,26,Cantonment
+P00903,M,50,Padegaon
+P00904,M,40,Beed Bypass
+P00905,F,31,Padegaon
+P00906,M,28,Padegaon
+P00907,F,90,Harsul
+P00908,M,37,Beed Bypass
+P00909,F,16,Harsul
+P00910,M,29,Cantonment
+P00911,F,41,Jalna Road
+P00912,F,52,Jalna Road
+P00913,F,52,Padegaon
+P00914,F,54,Waluj
+P00915,M,30,CIDCO
+P00916,M,48,Jalna Road
+P00917,F,26,Paithan Gate
+P00918,F,31,Beed Bypass
+P00919,M,25,Beed Bypass
+P00920,M,21,Garkheda
+P00921,F,61,CIDCO
+P00922,F,54,Jalna Road
+P00923,F,60,Harsul
+P00924,F,43,Waluj
+P00925,F,56,Beed Bypass
+P00926,M,10,Cantonment
+P00927,F,58,Cantonment
+P00928,M,45,Padegaon
+P00929,F,53,Paithan Gate
+P00930,M,49,Cantonment
+P00931,F,24,Waluj
+P00932,F,15,Paithan Gate
+P00933,F,29,Osmanpura
+P00934,F,52,Harsul
+P00935,M,54,Waluj
+P00936,F,17,Harsul
+P00937,M,24,Cantonment
+P00938,M,29,Padegaon
+P00939,M,36,Osmanpura
+P00940,M,17,Padegaon
+P00941,M,16,Osmanpura
+P00942,F,27,Padegaon
+P00943,F,44,Beed Bypass
+P00944,F,21,Cantonment
+P00945,M,40,Cantonment
+P00946,M,61,Osmanpura
+P00947,M,19,Beed Bypass
+P00948,F,38,Waluj
+P00949,F,60,Waluj
+P00950,M,34,CIDCO
+P00951,F,32,Garkheda
+P00952,M,63,CIDCO
+P00953,M,36,Harsul
+P00954,M,62,Harsul
+P00955,M,50,CIDCO
+P00956,F,36,CIDCO
+P00957,F,51,Beed Bypass
+P00958,M,48,Waluj
+P00959,F,60,Osmanpura
+P00960,F,32,Padegaon
+P00961,F,43,Jalna Road
+P00962,F,41,Garkheda
+P00963,M,55,Osmanpura
+P00964,F,24,Harsul
+P00965,M,60,Beed Bypass
+P00966,F,50,Garkheda
+P00967,M,18,Waluj
+P00968,F,64,Harsul
+P00969,M,82,Paithan Gate
+P00970,M,60,Beed Bypass
+P00971,F,68,Garkheda
+P00972,F,44,Jalna Road
+P00973,M,12,Jalna Road
+P00974,F,9,Garkheda
+P00975,F,47,Garkheda
+P00976,M,31,Osmanpura
+P00977,F,26,Waluj
+P00978,F,41,Osmanpura
+P00979,F,53,Cantonment
+P00980,M,16,Jalna Road
+P00981,M,34,Garkheda
+P00982,F,69,Paithan Gate
+P00983,F,23,Waluj
+P00984,F,58,Jalna Road
+P00985,F,33,Harsul
+P00986,F,52,Harsul
+P00987,F,62,Paithan Gate
+P00988,F,55,Garkheda
+P00989,F,58,Padegaon
+P00990,M,21,Paithan Gate
+P00991,M,62,Harsul
+P00992,F,27,Jalna Road
+P00993,M,47,Harsul
+P00994,M,47,Cantonment
+P00995,F,51,Cantonment
+P00996,M,48,Waluj
+P00997,M,27,Beed Bypass
+P00998,F,18,Garkheda
+P00999,F,58,Waluj
+P01000,M,45,Harsul
+P01001,M,63,Waluj
+P01002,M,41,Jalna Road
+P01003,F,17,CIDCO
+P01004,F,59,Waluj
+P01005,M,35,Beed Bypass
+P01006,F,48,Waluj
+P01007,M,30,Paithan Gate
+P01008,M,72,Padegaon
+P01009,F,26,Waluj
+P01010,M,36,CIDCO
+P01011,M,44,Waluj
+P01012,M,22,Garkheda
+P01013,F,48,Beed Bypass
+P01014,F,71,Garkheda
+P01015,F,33,Paithan Gate
+P01016,M,49,Osmanpura
+P01017,M,1,Cantonment
+P01018,F,41,Garkheda
+P01019,M,36,Jalna Road
+P01020,F,27,Paithan Gate
+P01021,F,61,Jalna Road
+P01022,M,36,Waluj
+P01023,F,39,Paithan Gate
+P01024,M,35,Padegaon
+P01025,M,7,CIDCO
+P01026,F,22,Osmanpura
+P01027,F,59,Osmanpura
+P01028,F,4,Jalna Road
+P01029,F,28,Jalna Road
+P01030,F,35,Waluj
+P01031,F,73,Osmanpura
+P01032,F,56,Jalna Road
+P01033,M,32,Cantonment
+P01034,F,65,Osmanpura
+P01035,F,29,Jalna Road
+P01036,M,60,Cantonment
+P01037,M,18,Paithan Gate
+P01038,M,61,Waluj
+P01039,M,35,Waluj
+P01040,F,23,Paithan Gate
+P01041,M,38,Padegaon
+P01042,F,47,Jalna Road
+P01043,F,33,Osmanpura
+P01044,F,52,Cantonment
+P01045,M,32,Cantonment
+P01046,M,53,Garkheda
+P01047,F,50,Garkheda
+P01048,F,41,Osmanpura
+P01049,F,34,Paithan Gate
+P01050,F,45,Beed Bypass
+P01051,M,52,Harsul
+P01052,F,79,Garkheda
+P01053,M,59,Cantonment
+P01054,M,60,Waluj
+P01055,F,92,Cantonment
+P01056,M,51,Cantonment
+P01057,M,51,Osmanpura
+P01058,M,55,CIDCO
+P01059,M,24,Harsul
+P01060,F,34,Paithan Gate
+P01061,M,33,CIDCO
+P01062,F,54,Cantonment
+P01063,F,39,Waluj
+P01064,M,44,Beed Bypass
+P01065,M,62,Paithan Gate
+P01066,F,58,Cantonment
+P01067,F,39,Beed Bypass
+P01068,F,30,Paithan Gate
+P01069,F,62,Harsul
+P01070,M,56,Jalna Road
+P01071,M,13,Harsul
+P01072,F,36,Cantonment
+P01073,M,45,CIDCO
+P01074,F,56,Beed Bypass
+P01075,F,58,Harsul
+P01076,F,47,Osmanpura
+P01077,M,53,Cantonment
+P01078,M,43,Osmanpura
+P01079,M,30,Garkheda
+P01080,M,37,Paithan Gate
+P01081,F,42,CIDCO
+P01082,M,41,Waluj
+P01083,M,8,CIDCO
+P01084,M,35,Padegaon
+P01085,M,43,Paithan Gate
+P01086,F,37,Padegaon
+P01087,M,38,Padegaon
+P01088,F,51,Harsul
+P01089,M,23,Paithan Gate
+P01090,F,13,Harsul
+P01091,M,36,Jalna Road
+P01092,M,56,Waluj
+P01093,F,72,Harsul
+P01094,F,56,Jalna Road
+P01095,F,16,Padegaon
+P01096,M,38,CIDCO
+P01097,M,47,Harsul
+P01098,F,45,Padegaon
+P01099,M,52,Beed Bypass
+P01100,F,25,Harsul
+P01101,F,43,Jalna Road
+P01102,F,50,Cantonment
+P01103,F,57,Harsul
+P01104,F,27,Garkheda
+P01105,M,36,Harsul
+P01106,M,1,Jalna Road
+P01107,F,31,Waluj
+P01108,F,33,Waluj
+P01109,M,24,Padegaon
+P01110,M,45,Harsul
+P01111,F,41,Osmanpura
+P01112,F,1,Garkheda
+P01113,F,46,Cantonment
+P01114,M,25,Padegaon
+P01115,M,51,Beed Bypass
+P01116,F,19,Beed Bypass
+P01117,M,43,Osmanpura
+P01118,F,37,Paithan Gate
+P01119,F,47,CIDCO
+P01120,M,44,Garkheda
+P01121,M,37,CIDCO
+P01122,M,14,Paithan Gate
+P01123,F,15,Garkheda
+P01124,F,31,Padegaon
+P01125,M,42,Harsul
+P01126,F,31,Beed Bypass
+P01127,M,53,Paithan Gate
+P01128,F,37,CIDCO
+P01129,F,25,Cantonment
+P01130,M,37,Waluj
+P01131,M,46,Padegaon
+P01132,F,48,Padegaon
+P01133,M,76,Waluj
+P01134,F,30,Osmanpura
+P01135,M,41,Garkheda
+P01136,M,50,Cantonment
+P01137,M,42,Jalna Road
+P01138,M,33,Waluj
+P01139,M,14,Beed Bypass
+P01140,M,33,Waluj
+P01141,F,23,Waluj
+P01142,M,11,CIDCO
+P01143,M,28,Padegaon
+P01144,M,23,Cantonment
+P01145,M,53,Garkheda
+P01146,M,53,Jalna Road
+P01147,F,26,Beed Bypass
+P01148,M,37,Paithan Gate
+P01149,F,9,Waluj
+P01150,F,33,Paithan Gate
+P01151,M,49,Garkheda
+P01152,M,57,Jalna Road
+P01153,M,29,Paithan Gate
+P01154,F,61,Garkheda
+P01155,M,15,Padegaon
+P01156,F,20,Jalna Road
+P01157,F,55,Osmanpura
+P01158,F,72,Cantonment
+P01159,F,51,Osmanpura
+P01160,F,41,Harsul
+P01161,M,2,Paithan Gate
+P01162,M,6,Waluj
+P01163,M,44,Waluj
+P01164,F,36,CIDCO
+P01165,F,22,Jalna Road
+P01166,F,43,CIDCO
+P01167,M,44,Harsul
+P01168,F,59,Jalna Road
+P01169,F,44,Osmanpura
+P01170,F,64,Harsul
+P01171,F,42,Beed Bypass
+P01172,M,40,Padegaon
+P01173,M,61,CIDCO
+P01174,F,24,Waluj
+P01175,M,92,Waluj
+P01176,M,49,Osmanpura
+P01177,M,49,Beed Bypass
+P01178,M,51,Paithan Gate
+P01179,F,76,Jalna Road
+P01180,F,56,Osmanpura
+P01181,M,13,Osmanpura
+P01182,M,67,Harsul
+P01183,M,36,CIDCO
+P01184,F,44,Harsul
+P01185,F,19,Beed Bypass
+P01186,F,51,Cantonment
+P01187,M,30,Waluj
+P01188,M,44,Harsul
+P01189,M,37,Beed Bypass
+P01190,F,77,Jalna Road
+P01191,M,78,CIDCO
+P01192,F,43,Padegaon
+P01193,F,43,Garkheda
+P01194,M,35,CIDCO
+P01195,M,62,Paithan Gate
+P01196,M,36,Cantonment
+P01197,M,34,Padegaon
+P01198,M,60,Jalna Road
+P01199,F,32,Garkheda
+P01200,M,41,CIDCO
+P01201,M,14,Osmanpura
+P01202,F,55,CIDCO
+P01203,F,77,Cantonment
+P01204,M,55,Osmanpura
+P01205,F,68,Waluj
+P01206,F,27,Waluj
+P01207,F,46,Osmanpura
+P01208,F,25,Cantonment
+P01209,M,38,CIDCO
+P01210,F,56,Osmanpura
+P01211,M,44,Paithan Gate
+P01212,F,17,Paithan Gate
+P01213,F,18,Cantonment
+P01214,M,17,Paithan Gate
+P01215,M,51,Waluj
+P01216,F,79,Garkheda
+P01217,F,67,Harsul
+P01218,M,8,Cantonment
+P01219,F,68,Padegaon
+P01220,F,59,Padegaon
+P01221,F,14,Osmanpura
+P01222,M,37,Beed Bypass
+P01223,M,62,Waluj
+P01224,F,52,Osmanpura
+P01225,M,18,Jalna Road
+P01226,F,53,Beed Bypass
+P01227,M,4,Jalna Road
+P01228,F,38,Garkheda
+P01229,M,62,Harsul
+P01230,M,42,Osmanpura
+P01231,F,33,Padegaon
+P01232,F,58,Beed Bypass
+P01233,F,60,Harsul
+P01234,F,66,Padegaon
+P01235,F,58,Beed Bypass
+P01236,F,61,Harsul
+P01237,M,55,Paithan Gate
+P01238,F,47,CIDCO
+P01239,F,44,Beed Bypass
+P01240,M,38,Garkheda
+P01241,M,20,Harsul
+P01242,F,25,CIDCO
+P01243,F,37,Jalna Road
+P01244,F,46,Garkheda
+P01245,F,68,Padegaon
+P01246,F,41,CIDCO
+P01247,M,60,CIDCO
+P01248,M,61,Waluj
+P01249,M,38,Paithan Gate
+P01250,M,53,Waluj
+P01251,F,38,Cantonment
+P01252,F,66,Padegaon
+P01253,M,53,Waluj
+P01254,M,21,Osmanpura
+P01255,F,45,Waluj
+P01256,M,72,CIDCO
+P01257,F,39,Jalna Road
+P01258,M,50,Padegaon
+P01259,F,52,Osmanpura
+P01260,M,23,CIDCO
+P01261,F,51,Garkheda
+P01262,M,17,Harsul
+P01263,F,31,Osmanpura
+P01264,M,61,CIDCO
+P01265,M,48,Beed Bypass
+P01266,F,37,Waluj
+P01267,M,50,Cantonment
+P01268,M,41,Harsul
+P01269,M,42,Osmanpura
+P01270,M,54,Waluj
+P01271,M,29,Beed Bypass
+P01272,F,43,Padegaon
+P01273,M,36,Jalna Road
+P01274,F,13,Padegaon
+P01275,F,25,Beed Bypass
+P01276,M,70,Garkheda
+P01277,F,49,Garkheda
+P01278,F,18,Padegaon
+P01279,F,14,Garkheda
+P01280,M,40,Harsul
+P01281,M,70,Garkheda
+P01282,M,39,Paithan Gate
+P01283,F,66,Padegaon
+P01284,F,48,Cantonment
+P01285,F,50,Jalna Road
+P01286,M,18,Osmanpura
+P01287,F,59,Beed Bypass
+P01288,M,36,Beed Bypass
+P01289,F,58,Jalna Road
+P01290,M,27,Waluj
+P01291,F,45,Paithan Gate
+P01292,F,48,Jalna Road
+P01293,M,39,Padegaon
+P01294,M,49,Garkheda
+P01295,F,37,Harsul
+P01296,M,30,Garkheda
+P01297,F,71,Jalna Road
+P01298,F,61,Cantonment
+P01299,F,28,Osmanpura
+P01300,M,52,Garkheda
+P01301,M,29,Padegaon
+P01302,M,21,CIDCO
+P01303,F,61,Paithan Gate
+P01304,M,11,CIDCO
+P01305,M,59,Osmanpura
+P01306,M,37,Paithan Gate
+P01307,F,38,Garkheda
+P01308,M,49,CIDCO
+P01309,F,52,Beed Bypass
+P01310,F,27,CIDCO
+P01311,F,55,Harsul
+P01312,F,44,Cantonment
+P01313,F,19,Harsul
+P01314,F,39,Jalna Road
+P01315,M,67,Garkheda
+P01316,F,72,Paithan Gate
+P01317,F,55,Beed Bypass
+P01318,F,21,Paithan Gate
+P01319,F,51,Osmanpura
+P01320,F,57,Cantonment
+P01321,F,55,Waluj
+P01322,F,56,Cantonment
+P01323,M,49,Jalna Road
+P01324,M,41,Osmanpura
+P01325,M,31,Padegaon
+P01326,M,8,CIDCO
+P01327,M,48,Osmanpura
+P01328,M,45,Jalna Road
+P01329,F,52,CIDCO
+P01330,M,18,Garkheda
+P01331,F,54,Cantonment
+P01332,F,79,Garkheda
+P01333,M,43,Osmanpura
+P01334,M,41,Waluj
+P01335,M,48,Harsul
+P01336,F,79,CIDCO
+P01337,M,24,Cantonment
+P01338,F,46,Garkheda
+P01339,F,28,Cantonment
+P01340,F,32,Cantonment
+P01341,M,41,Beed Bypass
+P01342,M,66,Cantonment
+P01343,M,74,Paithan Gate
+P01344,M,50,Garkheda
+P01345,M,35,CIDCO
+P01346,F,87,CIDCO
+P01347,F,34,Osmanpura
+P01348,F,32,Garkheda
+P01349,F,10,CIDCO
+P01350,M,67,Jalna Road
+P01351,F,59,Paithan Gate
+P01352,F,86,Harsul
+P01353,F,17,CIDCO
+P01354,F,68,Paithan Gate
+P01355,M,43,Jalna Road
+P01356,M,57,Cantonment
+P01357,M,12,Osmanpura
+P01358,M,68,Cantonment
+P01359,F,56,Beed Bypass
+P01360,M,41,Beed Bypass
+P01361,F,54,Waluj
+P01362,F,28,Padegaon
+P01363,M,32,Beed Bypass
+P01364,M,34,Garkheda
+P01365,F,9,Osmanpura
+P01366,F,58,Garkheda
+P01367,M,63,Beed Bypass
+P01368,M,29,Cantonment
+P01369,F,48,Padegaon
+P01370,M,37,Waluj
+P01371,F,48,Jalna Road
+P01372,M,31,Garkheda
+P01373,M,26,Paithan Gate
+P01374,F,61,Jalna Road
+P01375,F,41,Garkheda
+P01376,F,78,Osmanpura
+P01377,M,43,Paithan Gate
+P01378,F,25,Jalna Road
+P01379,F,64,Paithan Gate
+P01380,F,53,Cantonment
+P01381,M,55,Harsul
+P01382,M,63,Padegaon
+P01383,F,30,CIDCO
+P01384,M,40,Waluj
+P01385,F,39,Cantonment
+P01386,M,19,Jalna Road
+P01387,F,37,Waluj
+P01388,M,66,Garkheda
+P01389,F,46,Padegaon
+P01390,F,18,Harsul
+P01391,M,14,CIDCO
+P01392,F,72,Cantonment
+P01393,F,40,Padegaon
+P01394,F,30,CIDCO
+P01395,M,37,Osmanpura
+P01396,F,15,Jalna Road
+P01397,F,68,CIDCO
+P01398,F,35,Harsul
+P01399,M,67,Cantonment
+P01400,F,43,Beed Bypass
+P01401,F,68,Waluj
+P01402,F,47,Harsul
+P01403,M,57,Paithan Gate
+P01404,M,55,Padegaon
+P01405,F,53,Osmanpura
+P01406,F,48,Cantonment
+P01407,F,38,Harsul
+P01408,M,76,Cantonment
+P01409,M,26,Waluj
+P01410,F,42,Garkheda
+P01411,M,42,Paithan Gate
+P01412,M,49,Padegaon
+P01413,F,34,Osmanpura
+P01414,F,48,Waluj
+P01415,F,39,Cantonment
+P01416,M,14,Garkheda
+P01417,M,42,Harsul
+P01418,F,22,Harsul
+P01419,M,11,Harsul
+P01420,M,44,Osmanpura
+P01421,M,51,Jalna Road
+P01422,F,51,CIDCO
+P01423,F,52,Beed Bypass
+P01424,F,7,Osmanpura
+P01425,F,18,Harsul
+P01426,M,78,Harsul
+P01427,M,23,Garkheda
+P01428,F,53,Paithan Gate
+P01429,M,30,Garkheda
+P01430,M,43,Cantonment
+P01431,M,31,Cantonment
+P01432,M,52,Paithan Gate
+P01433,F,44,Padegaon
+P01434,F,34,Harsul
+P01435,M,23,Waluj
+P01436,F,47,Harsul
+P01437,F,20,Harsul
+P01438,F,50,Harsul
+P01439,F,89,Cantonment
+P01440,M,66,Osmanpura
+P01441,F,55,Paithan Gate
+P01442,M,40,Beed Bypass
+P01443,M,7,Paithan Gate
+P01444,M,18,Waluj
+P01445,M,65,Paithan Gate
+P01446,M,28,Beed Bypass
+P01447,M,29,Beed Bypass
+P01448,F,39,Garkheda
+P01449,M,23,Waluj
+P01450,M,20,Beed Bypass
+P01451,M,41,Beed Bypass
+P01452,M,26,Paithan Gate
+P01453,M,29,Osmanpura
+P01454,M,28,Osmanpura
+P01455,M,51,Paithan Gate
+P01456,F,38,Paithan Gate
+P01457,F,39,Garkheda
+P01458,F,53,Osmanpura
+P01459,F,39,Paithan Gate
+P01460,F,37,Garkheda
+P01461,F,50,Beed Bypass
+P01462,F,54,Garkheda
+P01463,F,39,Garkheda
+P01464,F,43,Beed Bypass
+P01465,F,28,Padegaon
+P01466,M,27,Waluj
+P01467,M,56,Harsul
+P01468,M,50,Osmanpura
+P01469,F,50,Waluj
+P01470,F,47,Padegaon
+P01471,M,43,Beed Bypass
+P01472,F,55,Osmanpura
+P01473,F,59,Padegaon
+P01474,F,58,Cantonment
+P01475,M,40,Waluj
+P01476,M,67,Harsul
+P01477,F,46,Osmanpura
+P01478,F,53,Padegaon
+P01479,F,47,Paithan Gate
+P01480,F,46,Beed Bypass
+P01481,F,29,Paithan Gate
+P01482,M,55,Waluj
+P01483,M,92,Jalna Road
+P01484,M,35,Paithan Gate
+P01485,F,43,Padegaon
+P01486,F,34,Jalna Road
+P01487,M,33,Osmanpura
+P01488,F,70,Jalna Road
+P01489,M,30,Harsul
+P01490,M,33,CIDCO
+P01491,M,13,Beed Bypass
+P01492,M,28,Waluj
+P01493,F,11,CIDCO
+P01494,M,53,Padegaon
+P01495,F,92,Beed Bypass
+P01496,F,35,Beed Bypass
+P01497,M,12,Waluj
+P01498,M,58,Osmanpura
+P01499,F,29,Garkheda
+P01500,M,65,CIDCO
+P01501,F,37,Osmanpura
+P01502,M,31,Padegaon
+P01503,F,39,CIDCO
+P01504,F,56,Paithan Gate
+P01505,M,38,Waluj
+P01506,M,33,Jalna Road
+P01507,F,38,Paithan Gate
+P01508,M,19,Garkheda
+P01509,M,49,Paithan Gate
+P01510,M,10,Jalna Road
+P01511,M,34,Osmanpura
+P01512,F,56,Cantonment
+P01513,F,47,Paithan Gate
+P01514,M,53,Jalna Road
+P01515,F,41,Paithan Gate
+P01516,M,63,Osmanpura
+P01517,M,59,Jalna Road
+P01518,F,50,Padegaon
+P01519,F,59,Padegaon
+P01520,M,56,Osmanpura
+P01521,M,34,Garkheda
+P01522,F,18,Osmanpura
+P01523,F,50,Waluj
+P01524,M,52,CIDCO
+P01525,M,62,CIDCO
+P01526,F,25,Paithan Gate
+P01527,M,26,CIDCO
+P01528,M,50,Cantonment
+P01529,M,41,Beed Bypass
+P01530,M,8,Osmanpura
+P01531,F,49,Cantonment
+P01532,F,9,CIDCO
+P01533,F,25,Beed Bypass
+P01534,F,66,Padegaon
+P01535,F,75,Harsul
+P01536,M,20,Harsul
+P01537,M,36,Osmanpura
+P01538,F,43,CIDCO
+P01539,M,74,Osmanpura
+P01540,F,33,Garkheda
+P01541,F,33,Waluj
+P01542,M,70,Garkheda
+P01543,M,35,Paithan Gate
+P01544,M,55,Padegaon
+P01545,M,15,Jalna Road
+P01546,M,39,Paithan Gate
+P01547,M,12,Beed Bypass
+P01548,F,23,Cantonment
+P01549,F,57,Garkheda
+P01550,F,41,Osmanpura
+P01551,M,36,Waluj
+P01552,M,29,Beed Bypass
+P01553,M,38,Jalna Road
+P01554,M,47,Beed Bypass
+P01555,F,60,Jalna Road
+P01556,M,1,Jalna Road
+P01557,M,27,Cantonment
+P01558,F,45,Garkheda
+P01559,M,40,Cantonment
+P01560,M,49,Osmanpura
+P01561,M,47,Jalna Road
+P01562,F,37,Beed Bypass
+P01563,F,33,Osmanpura
+P01564,M,38,Padegaon
+P01565,F,63,Beed Bypass
+P01566,F,29,Padegaon
+P01567,F,41,Jalna Road
+P01568,M,45,Harsul
+P01569,M,70,Jalna Road
+P01570,F,37,Jalna Road
+P01571,M,59,Harsul
+P01572,F,64,Osmanpura
+P01573,F,41,Padegaon
+P01574,M,38,CIDCO
+P01575,F,36,Padegaon
+P01576,F,37,Harsul
+P01577,F,57,Beed Bypass
+P01578,M,46,Waluj
+P01579,F,46,Harsul
+P01580,F,22,Jalna Road
+P01581,F,25,Osmanpura
+P01582,F,81,CIDCO
+P01583,F,39,Padegaon
+P01584,M,28,Beed Bypass
+P01585,M,68,Beed Bypass
+P01586,M,47,Beed Bypass
+P01587,F,52,Garkheda
+P01588,F,40,Padegaon
+P01589,F,36,Beed Bypass
+P01590,M,39,Jalna Road
+P01591,F,17,Cantonment
+P01592,F,40,Paithan Gate
+P01593,M,47,Cantonment
+P01594,F,75,Beed Bypass
+P01595,F,44,Waluj
+P01596,F,1,Padegaon
+P01597,M,40,Padegaon
+P01598,F,91,Padegaon
+P01599,F,58,Beed Bypass
+P01600,F,27,Paithan Gate
+P01601,F,53,Jalna Road
+P01602,F,29,Paithan Gate
+P01603,M,18,Padegaon
+P01604,F,36,Waluj
+P01605,F,44,Osmanpura
+P01606,F,8,Cantonment
+P01607,M,21,Padegaon
+P01608,M,42,Osmanpura
+P01609,F,35,Jalna Road
+P01610,M,49,Harsul
+P01611,F,20,Cantonment
+P01612,M,55,Padegaon
+P01613,F,21,CIDCO
+P01614,F,72,CIDCO
+P01615,M,11,Harsul
+P01616,F,22,Garkheda
+P01617,M,50,Beed Bypass
+P01618,F,72,Paithan Gate
+P01619,F,48,Cantonment
+P01620,F,52,Harsul
+P01621,M,42,Cantonment
+P01622,M,24,Paithan Gate
+P01623,F,33,Jalna Road
+P01624,F,20,Cantonment
+P01625,F,19,Osmanpura
+P01626,M,49,Beed Bypass
+P01627,M,22,CIDCO
+P01628,F,48,Harsul
+P01629,M,19,CIDCO
+P01630,M,47,Osmanpura
+P01631,F,33,Waluj
+P01632,M,67,Garkheda
+P01633,F,48,Cantonment
+P01634,M,64,Paithan Gate
+P01635,F,28,Harsul
+P01636,F,43,CIDCO
+P01637,F,24,Waluj
+P01638,M,35,Waluj
+P01639,F,37,CIDCO
+P01640,F,29,Padegaon
+P01641,M,20,Waluj
+P01642,M,17,Padegaon
+P01643,M,1,Jalna Road
+P01644,F,23,Jalna Road
+P01645,F,53,Beed Bypass
+P01646,F,13,Beed Bypass
+P01647,F,17,Garkheda
+P01648,F,74,Jalna Road
+P01649,F,31,Waluj
+P01650,M,48,Harsul
+P01651,F,54,Jalna Road
+P01652,M,54,Jalna Road
+P01653,F,15,Harsul
+P01654,F,38,Padegaon
+P01655,M,13,Paithan Gate
+P01656,F,86,Beed Bypass
+P01657,M,13,Paithan Gate
+P01658,F,23,Garkheda
+P01659,F,23,Jalna Road
+P01660,F,15,Jalna Road
+P01661,M,66,CIDCO
+P01662,M,86,Beed Bypass
+P01663,M,33,Padegaon
+P01664,M,18,CIDCO
+P01665,M,2,Garkheda
+P01666,M,38,Garkheda
+P01667,F,36,Cantonment
+P01668,M,30,Cantonment
+P01669,M,46,Jalna Road
+P01670,F,49,Paithan Gate
+P01671,F,48,Jalna Road
+P01672,F,36,Waluj
+P01673,F,22,Cantonment
+P01674,F,54,Osmanpura
+P01675,F,42,Harsul
+P01676,F,58,Paithan Gate
+P01677,F,56,CIDCO
+P01678,M,16,Cantonment
+P01679,M,16,Garkheda
+P01680,M,28,Cantonment
+P01681,M,23,Padegaon
+P01682,F,56,Cantonment
+P01683,M,48,Osmanpura
+P01684,M,62,Osmanpura
+P01685,M,49,Jalna Road
+P01686,F,46,Osmanpura
+P01687,M,64,Osmanpura
+P01688,F,50,Padegaon
+P01689,F,43,CIDCO
+P01690,M,69,CIDCO
+P01691,F,44,Waluj
+P01692,M,37,Padegaon
+P01693,M,27,Jalna Road
+P01694,F,55,Jalna Road
+P01695,F,64,Padegaon
+P01696,M,41,Osmanpura
+P01697,F,66,Beed Bypass
+P01698,M,7,Garkheda
+P01699,F,41,Garkheda
+P01700,F,41,Waluj
+P01701,F,29,Osmanpura
+P01702,F,85,Beed Bypass
+P01703,M,41,Waluj
+P01704,F,35,Osmanpura
+P01705,F,42,Garkheda
+P01706,F,6,Garkheda
+P01707,M,28,Beed Bypass
+P01708,M,60,Jalna Road
+P01709,M,31,Waluj
+P01710,M,27,Harsul
+P01711,M,66,Harsul
+P01712,M,66,Jalna Road
+P01713,F,51,Garkheda
+P01714,M,34,Beed Bypass
+P01715,F,38,Padegaon
+P01716,F,28,Osmanpura
+P01717,F,24,Waluj
+P01718,F,23,Garkheda
+P01719,F,31,Beed Bypass
+P01720,F,23,Beed Bypass
+P01721,F,14,Jalna Road
+P01722,F,46,Cantonment
+P01723,F,46,Osmanpura
+P01724,F,73,CIDCO
+P01725,F,30,Garkheda
+P01726,M,47,Paithan Gate
+P01727,F,48,Cantonment
+P01728,F,37,Garkheda
+P01729,F,55,CIDCO
+P01730,F,56,Osmanpura
+P01731,M,48,Paithan Gate
+P01732,F,37,Osmanpura
+P01733,M,36,Paithan Gate
+P01734,M,17,Cantonment
+P01735,M,27,Beed Bypass
+P01736,M,31,Beed Bypass
+P01737,M,22,CIDCO
+P01738,M,50,CIDCO
+P01739,F,64,Paithan Gate
+P01740,F,26,Paithan Gate
+P01741,M,47,Garkheda
+P01742,F,23,Padegaon
+P01743,M,37,Paithan Gate
+P01744,F,30,Paithan Gate
+P01745,M,53,Jalna Road
+P01746,F,30,Harsul
+P01747,M,60,Padegaon
+P01748,F,38,Paithan Gate
+P01749,M,30,Garkheda
+P01750,F,19,Padegaon
+P01751,M,47,CIDCO
+P01752,F,58,Osmanpura
+P01753,F,47,CIDCO
+P01754,F,82,Cantonment
+P01755,F,68,Harsul
+P01756,F,36,Padegaon
+P01757,M,36,Osmanpura
+P01758,M,50,Cantonment
+P01759,M,27,Osmanpura
+P01760,M,63,Beed Bypass
+P01761,F,49,Jalna Road
+P01762,F,47,CIDCO
+P01763,F,54,Waluj
+P01764,F,73,Harsul
+P01765,F,45,Cantonment
+P01766,F,40,Jalna Road
+P01767,F,69,CIDCO
+P01768,M,59,Paithan Gate
+P01769,F,36,Beed Bypass
+P01770,F,42,Garkheda
+P01771,M,46,CIDCO
+P01772,M,49,Garkheda
+P01773,F,18,Osmanpura
+P01774,F,14,Harsul
+P01775,F,26,Garkheda
+P01776,F,25,Harsul
+P01777,M,30,CIDCO
+P01778,M,53,Beed Bypass
+P01779,F,39,Jalna Road
+P01780,F,46,Paithan Gate
+P01781,F,20,Cantonment
+P01782,F,34,Jalna Road
+P01783,M,53,Jalna Road
+P01784,F,53,Harsul
+P01785,M,29,Cantonment
+P01786,M,45,Osmanpura
+P01787,M,82,Beed Bypass
+P01788,M,42,Waluj
+P01789,F,30,Padegaon
+P01790,M,39,Cantonment
+P01791,M,44,CIDCO
+P01792,F,39,CIDCO
+P01793,F,41,CIDCO
+P01794,M,16,Waluj
+P01795,M,25,Waluj
+P01796,M,39,Beed Bypass
+P01797,F,39,Harsul
+P01798,M,32,Garkheda
+P01799,M,39,Paithan Gate
+P01800,M,43,Paithan Gate
+P01801,F,58,Padegaon
+P01802,M,40,Waluj
+P01803,F,49,Garkheda
+P01804,M,32,Garkheda
+P01805,F,52,CIDCO
+P01806,M,49,Padegaon
+P01807,M,58,Cantonment
+P01808,M,55,Garkheda
+P01809,F,53,Garkheda
+P01810,F,40,CIDCO
+P01811,M,46,Padegaon
+P01812,M,61,Padegaon
+P01813,F,30,Padegaon
+P01814,F,31,Garkheda
+P01815,M,45,CIDCO
+P01816,M,49,Garkheda
+P01817,F,27,Beed Bypass
+P01818,F,41,Beed Bypass
+P01819,F,40,Jalna Road
+P01820,F,2,CIDCO
+P01821,F,38,Osmanpura
+P01822,M,39,Harsul
+P01823,F,39,Garkheda
+P01824,M,67,Beed Bypass
+P01825,M,20,Cantonment
+P01826,M,27,Garkheda
+P01827,M,1,Paithan Gate
+P01828,F,33,Waluj
+P01829,M,35,Padegaon
+P01830,M,33,CIDCO
+P01831,F,62,Osmanpura
+P01832,F,57,Padegaon
+P01833,F,43,Padegaon
+P01834,F,35,CIDCO
+P01835,F,60,Padegaon
+P01836,M,42,Paithan Gate
+P01837,F,27,Beed Bypass
+P01838,F,11,Jalna Road
+P01839,M,34,Paithan Gate
+P01840,M,56,Padegaon
+P01841,M,83,CIDCO
+P01842,M,43,Garkheda
+P01843,M,28,Paithan Gate
+P01844,M,21,Jalna Road
+P01845,F,52,CIDCO
+P01846,F,10,Cantonment
+P01847,M,52,Waluj
+P01848,F,57,Waluj
+P01849,M,50,Padegaon
+P01850,F,38,Paithan Gate
+P01851,F,52,Beed Bypass
+P01852,M,45,CIDCO
+P01853,F,28,CIDCO
+P01854,F,75,CIDCO
+P01855,F,36,Osmanpura
+P01856,F,56,Osmanpura
+P01857,F,1,Paithan Gate
+P01858,M,65,Osmanpura
+P01859,F,68,CIDCO
+P01860,F,43,Harsul
+P01861,F,52,Jalna Road
+P01862,M,52,Paithan Gate
+P01863,F,30,Beed Bypass
+P01864,M,52,Harsul
+P01865,F,27,Harsul
+P01866,M,31,Garkheda
+P01867,F,62,Padegaon
+P01868,F,60,Cantonment
+P01869,F,29,Padegaon
+P01870,F,29,Beed Bypass
+P01871,M,30,Waluj
+P01872,F,55,Osmanpura
+P01873,F,24,Paithan Gate
+P01874,M,48,Padegaon
+P01875,M,55,Harsul
+P01876,M,40,Jalna Road
+P01877,M,60,Harsul
+P01878,F,37,Osmanpura
+P01879,F,38,Cantonment
+P01880,M,24,Harsul
+P01881,F,60,Osmanpura
+P01882,M,28,Jalna Road
+P01883,F,48,Paithan Gate
+P01884,M,41,Paithan Gate
+P01885,F,23,Osmanpura
+P01886,F,31,Osmanpura
+P01887,M,67,Jalna Road
+P01888,F,46,CIDCO
+P01889,F,24,Waluj
+P01890,M,47,Jalna Road
+P01891,M,39,Harsul
+P01892,F,92,Garkheda
+P01893,M,47,Padegaon
+P01894,M,35,Waluj
+P01895,F,68,Padegaon
+P01896,F,9,Garkheda
+P01897,M,44,Cantonment
+P01898,M,78,Padegaon
+P01899,F,40,Osmanpura
+P01900,F,11,Harsul
+P01901,F,35,Waluj
+P01902,M,68,Osmanpura
+P01903,F,49,CIDCO
+P01904,F,27,Garkheda
+P01905,M,30,Cantonment
+P01906,F,32,Cantonment
+P01907,F,49,Harsul
+P01908,M,66,Beed Bypass
+P01909,M,61,Garkheda
+P01910,F,50,Waluj
+P01911,M,18,Cantonment
+P01912,M,18,Garkheda
+P01913,M,52,Padegaon
+P01914,M,18,Waluj
+P01915,M,38,CIDCO
+P01916,F,47,Cantonment
+P01917,M,22,Beed Bypass
+P01918,M,24,Osmanpura
+P01919,F,40,Osmanpura
+P01920,M,51,Garkheda
+P01921,F,61,Jalna Road
+P01922,M,53,Paithan Gate
+P01923,M,43,Padegaon
+P01924,M,29,Garkheda
+P01925,M,23,Cantonment
+P01926,M,33,Garkheda
+P01927,F,49,Cantonment
+P01928,M,48,Garkheda
+P01929,F,4,Padegaon
+P01930,F,28,Waluj
+P01931,M,64,Padegaon
+P01932,F,43,Cantonment
+P01933,M,16,Jalna Road
+P01934,M,84,Jalna Road
+P01935,M,41,Jalna Road
+P01936,F,49,Cantonment
+P01937,F,49,Cantonment
+P01938,M,35,Padegaon
+P01939,F,29,CIDCO
+P01940,F,80,Jalna Road
+P01941,M,60,Harsul
+P01942,F,57,Paithan Gate
+P01943,F,52,Paithan Gate
+P01944,F,24,Osmanpura
+P01945,F,65,Garkheda
+P01946,M,27,Garkheda
+P01947,M,47,Garkheda
+P01948,F,12,Paithan Gate
+P01949,M,5,Harsul
+P01950,M,48,Harsul
+P01951,F,27,Beed Bypass
+P01952,M,6,Osmanpura
+P01953,M,52,Cantonment
+P01954,F,80,Harsul
+P01955,M,67,Harsul
+P01956,F,37,Waluj
+P01957,F,42,Harsul
+P01958,F,58,Osmanpura
+P01959,M,62,Cantonment
+P01960,M,36,Harsul
+P01961,F,43,Osmanpura
+P01962,M,47,Beed Bypass
+P01963,F,52,Cantonment
+P01964,M,40,Jalna Road
+P01965,M,40,Jalna Road
+P01966,F,67,Padegaon
+P01967,F,64,Cantonment
+P01968,F,51,Osmanpura
+P01969,M,73,Beed Bypass
+P01970,F,35,CIDCO
+P01971,F,71,CIDCO
+P01972,M,52,Paithan Gate
+P01973,M,92,Padegaon
+P01974,F,21,Waluj
+P01975,M,30,CIDCO
+P01976,F,50,Waluj
+P01977,F,49,Cantonment
+P01978,M,77,Waluj
+P01979,M,30,CIDCO
+P01980,M,58,Waluj
+P01981,M,63,Waluj
+P01982,M,55,Jalna Road
+P01983,F,25,CIDCO
+P01984,M,67,Paithan Gate
+P01985,F,64,Beed Bypass
+P01986,M,53,Padegaon
+P01987,M,46,Beed Bypass
+P01988,M,46,Padegaon
+P01989,F,41,Garkheda
+P01990,M,54,Cantonment
+P01991,M,43,Harsul
+P01992,F,27,Jalna Road
+P01993,F,23,Paithan Gate
+P01994,M,28,CIDCO
+P01995,F,46,Osmanpura
+P01996,M,42,Osmanpura
+P01997,M,46,Padegaon
+P01998,F,51,Garkheda
+P01999,M,31,Jalna Road
+P02000,M,68,Padegaon
+P02001,F,37,Jalna Road
+P02002,M,34,Harsul
+P02003,F,51,Harsul
+P02004,F,9,Osmanpura
+P02005,F,28,Waluj
+P02006,F,60,Osmanpura
+P02007,F,11,Osmanpura
+P02008,F,62,Padegaon
+P02009,M,69,Jalna Road
+P02010,M,35,Garkheda
+P02011,F,47,Jalna Road
+P02012,F,62,Paithan Gate
+P02013,M,34,Jalna Road
+P02014,F,58,Osmanpura
+P02015,M,30,Padegaon
+P02016,F,33,Garkheda
+P02017,M,28,Jalna Road
+P02018,M,48,Garkheda
+P02019,M,63,Paithan Gate
+P02020,M,39,Paithan Gate
+P02021,M,19,Beed Bypass
+P02022,M,23,Jalna Road
+P02023,M,49,Padegaon
+P02024,M,75,Padegaon
+P02025,M,49,Harsul
+P02026,M,35,Garkheda
+P02027,M,56,Beed Bypass
+P02028,M,38,Garkheda
+P02029,M,35,Waluj
+P02030,M,25,Harsul
+P02031,M,67,CIDCO
+P02032,F,1,Garkheda
+P02033,F,56,Harsul
+P02034,F,34,CIDCO
+P02035,F,35,Padegaon
+P02036,F,72,Waluj
+P02037,M,29,Osmanpura
+P02038,F,30,Harsul
+P02039,F,40,Harsul
+P02040,F,49,Osmanpura
+P02041,F,34,CIDCO
+P02042,M,14,Garkheda
+P02043,F,26,Garkheda
+P02044,F,65,Paithan Gate
+P02045,M,43,Waluj
+P02046,F,50,Padegaon
+P02047,M,37,Jalna Road
+P02048,F,30,Harsul
+P02049,F,72,Beed Bypass
+P02050,M,39,Beed Bypass
+P02051,F,34,Cantonment
+P02052,M,62,Padegaon
+P02053,F,29,Waluj
+P02054,F,31,Osmanpura
+P02055,F,42,Waluj
+P02056,F,42,Osmanpura
+P02057,M,47,Paithan Gate
+P02058,M,80,Beed Bypass
+P02059,M,48,Beed Bypass
+P02060,M,1,Beed Bypass
+P02061,M,48,Cantonment
+P02062,M,43,Paithan Gate
+P02063,M,43,Jalna Road
+P02064,M,46,Waluj
+P02065,F,41,CIDCO
+P02066,M,41,Jalna Road
+P02067,F,53,Waluj
+P02068,M,32,Cantonment
+P02069,M,25,Paithan Gate
+P02070,F,92,Padegaon
+P02071,M,29,Cantonment
+P02072,M,44,Cantonment
+P02073,F,15,Padegaon
+P02074,M,44,Beed Bypass
+P02075,M,25,Jalna Road
+P02076,F,34,Waluj
+P02077,M,61,Waluj
+P02078,F,50,CIDCO
+P02079,M,52,Paithan Gate
+P02080,F,10,Waluj
+P02081,F,75,Jalna Road
+P02082,F,21,Padegaon
+P02083,F,70,Padegaon
+P02084,M,60,Paithan Gate
+P02085,F,52,CIDCO
+P02086,M,27,Cantonment
+P02087,F,45,Garkheda
+P02088,F,34,Waluj
+P02089,M,43,Waluj
+P02090,F,38,Cantonment
+P02091,M,5,Paithan Gate
+P02092,F,62,Waluj
+P02093,F,41,Cantonment
+P02094,M,33,CIDCO
+P02095,F,32,Jalna Road
+P02096,F,48,Harsul
+P02097,M,26,Cantonment
+P02098,F,1,Paithan Gate
+P02099,M,49,Waluj
+P02100,F,51,Waluj
+P02101,M,38,Cantonment
+P02102,F,21,Waluj
+P02103,F,44,CIDCO
+P02104,M,16,CIDCO
+P02105,M,24,Cantonment
+P02106,F,28,Waluj
+P02107,F,57,Waluj
+P02108,M,35,Cantonment
+P02109,M,34,Jalna Road
+P02110,M,77,Beed Bypass
+P02111,F,48,Padegaon
+P02112,M,48,CIDCO
+P02113,F,35,Cantonment
+P02114,F,31,Beed Bypass
+P02115,F,3,Beed Bypass
+P02116,M,59,Jalna Road
+P02117,M,50,Paithan Gate
+P02118,F,39,Padegaon
+P02119,F,40,Cantonment
+P02120,M,55,Padegaon
+P02121,M,14,Harsul
+P02122,M,31,Jalna Road
+P02123,M,22,Garkheda
+P02124,M,74,Cantonment
+P02125,F,58,CIDCO
+P02126,M,2,Harsul
+P02127,F,15,Paithan Gate
+P02128,M,40,Padegaon
+P02129,M,33,Paithan Gate
+P02130,F,18,CIDCO
+P02131,M,77,Padegaon
+P02132,F,48,Cantonment
+P02133,M,51,Jalna Road
+P02134,F,30,Osmanpura
+P02135,F,55,Waluj
+P02136,F,35,Padegaon
+P02137,M,37,Garkheda
+P02138,M,53,Padegaon
+P02139,M,13,Paithan Gate
+P02140,F,71,CIDCO
+P02141,M,45,Harsul
+P02142,M,65,Padegaon
+P02143,M,23,Osmanpura
+P02144,M,25,Beed Bypass
+P02145,M,21,Padegaon
+P02146,M,47,Beed Bypass
+P02147,M,43,CIDCO
+P02148,F,34,CIDCO
+P02149,M,24,Padegaon
+P02150,M,19,Osmanpura
+P02151,F,41,Jalna Road
+P02152,F,34,Cantonment
+P02153,M,30,Beed Bypass
+P02154,F,70,Garkheda
+P02155,F,41,Paithan Gate
+P02156,F,65,Cantonment
+P02157,F,32,Garkheda
+P02158,F,46,CIDCO
+P02159,M,41,Harsul
+P02160,M,11,Garkheda
+P02161,F,68,Cantonment
+P02162,F,40,Padegaon
+P02163,M,55,Waluj
+P02164,M,28,Jalna Road
+P02165,F,39,Garkheda
+P02166,M,26,Beed Bypass
+P02167,F,64,Cantonment
+P02168,F,48,CIDCO
+P02169,F,49,Garkheda
+P02170,F,66,Waluj
+P02171,F,63,Garkheda
+P02172,F,56,Osmanpura
+P02173,F,16,Garkheda
+P02174,F,29,Beed Bypass
+P02175,F,24,Padegaon
+P02176,M,55,Beed Bypass
+P02177,F,45,CIDCO
+P02178,M,17,Osmanpura
+P02179,F,39,Jalna Road
+P02180,F,15,Padegaon
+P02181,M,41,Harsul
+P02182,M,12,Jalna Road
+P02183,M,52,Beed Bypass
+P02184,F,49,Waluj
+P02185,M,76,Harsul
+P02186,M,57,CIDCO
+P02187,F,34,Paithan Gate
+P02188,F,57,Cantonment
+P02189,M,17,Jalna Road
+P02190,M,25,Garkheda
+P02191,F,48,Paithan Gate
+P02192,F,3,Harsul
+P02193,F,41,Garkheda
+P02194,M,24,Cantonment
+P02195,M,44,Beed Bypass
+P02196,M,23,Waluj
+P02197,F,50,Garkheda
+P02198,M,42,Osmanpura
+P02199,M,67,Osmanpura
+P02200,F,42,Jalna Road

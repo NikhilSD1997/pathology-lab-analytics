@@ -1,0 +1,41 @@
+doctor_id,doctor_name,specialty
+D001,Self / Walk-in,Walk-in
+D002,Dr. K. Gaikwad,Gynaecologist
+D003,Dr. V. Thorat,General Physician
+D004,Dr. S. Wagh,Orthopaedic
+D005,Dr. R. Patil,Diabetologist
+D006,Dr. N. Sawant,Surgeon
+D007,Dr. D. Salunke,General Physician
+D008,Dr. D. Chavan,General Physician
+D009,Dr. N. Joshi,Surgeon
+D010,Dr. J. Bhosale,Orthopaedic
+D011,Dr. N. Jadhav,Gynaecologist
+D012,Dr. R. Mane,Orthopaedic
+D013,Dr. G. Rane,Orthopaedic
+D014,Dr. M. Chavan,Gynaecologist
+D015,Dr. N. Gaikwad,Cardiologist
+D016,Dr. V. Shinde,General Physician
+D017,Dr. S. More,General Physician
+D018,Dr. J. Patil,Surgeon
+D019,Dr. J. Chavan,Diabetologist
+D020,Dr. P. Rane,General Physician
+D021,Dr. S. Salunke,Orthopaedic
+D022,Dr. D. Jadhav,General Physician
+D023,Dr. A. Sawant,Orthopaedic
+D024,Dr. V. Mane,General Physician
+D025,Dr. D. Chavan,Orthopaedic
+D026,Dr. G. Deshmukh,Orthopaedic
+D027,Dr. M. Bhosale,Orthopaedic
+D028,Dr. V. Kulkarni,Diabetologist
+D029,Dr. N. Joshi,Paediatrician
+D030,Dr. D. Wagh,Surgeon
+D031,Dr. H. Salunke,General Physician
+D032,Dr. M. Sawant,Orthopaedic
+D033,Dr. M. Pawar,Diabetologist
+D034,Dr. J. Jadhav,Paediatrician
+D035,Dr. A. Bhosale,Paediatrician
+D036,Dr. G. Deshmukh,Diabetologist
+D037,Dr. V. Joshi,General Physician
+D038,Dr. D. Bhosale,General Physician
+D039,Dr. P. Shinde,General Physician
+D040,Dr. N. Wagh,General Physician

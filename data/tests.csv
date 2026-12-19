@@ -1,0 +1,21 @@
+test_code,test_name,department,price,tat_target_hours
+CBC,Complete Blood Count,Haematology,300,4
+ESR,Erythrocyte Sedimentation Rate,Haematology,120,4
+PLT,Platelet Count,Haematology,150,4
+HBA1C,HbA1c,Biochemistry,550,6
+FBS,Fasting Blood Sugar,Biochemistry,100,4
+LFT,Liver Function Test,Biochemistry,650,6
+KFT,Kidney Function Test,Biochemistry,600,6
+LIPID,Lipid Profile,Biochemistry,700,6
+TSH,TSH,Immunoassay,400,8
+THY3,Thyroid Profile (T3 T4 TSH),Immunoassay,650,8
+VITD,Vitamin D (25-OH),Immunoassay,1400,24
+VITB12,Vitamin B12,Immunoassay,1000,24
+NS1,Dengue NS1 Antigen,Serology,800,6
+WIDAL,Widal Test,Serology,250,6
+CRP,C-Reactive Protein,Serology,500,6
+URINE,Urine Routine & Microscopy,Clinical Pathology,150,3
+UCS,Urine Culture & Sensitivity,Microbiology,800,72
+BCS,Blood Culture & Sensitivity,Microbiology,1200,120
+HISTO,Histopathology (Small Biopsy),Histopathology,1800,96
+PAP,PAP Smear (Cytology),Histopathology,900,72
